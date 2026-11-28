@@ -193,6 +193,12 @@
 
 ## TC-011 – Sort products by price (low to high)
 
+**Test Steps:**
+1. Open the login page.
+2. Enter the correct user credentials.
+3. Click Login.
+4. Sort products by price (low to high)
+
 **Expected Result:**
 - Products are displayed from the lowest to the highest price.
 
@@ -203,6 +209,12 @@
 
 ## TC-012 – Sort products by price (high to low)
 
+**Test Steps:**
+1. Open the login page.
+2. Enter the correct user credentials.
+3. Click Login.
+4. Sort products by price (high to low)
+   
 **Expected Result:**
 - Products are displayed from the highest to the lowest price.
 
@@ -212,6 +224,12 @@
 ---
 
 ## TC-013 – Sort products by name (A to Z)
+
+**Test Steps:**
+1. Open the login page.
+2. Enter the correct user credentials.
+3. Click Login.
+4. Sort products by name (A to Z)
 
 **Expected Result:**
 - Products are displayed alphabetically from A to Z.
@@ -223,6 +241,12 @@
 
 ## TC-014 – Sort products by name (Z to A)
 
+**Test Steps:**
+1. Open the login page.
+2. Enter the correct user credentials.
+3. Click Login.
+4. Sort products by name (Z to A)
+
 **Expected Result:**
 - Products are displayed alphabetically from Z to A.
 
@@ -232,6 +256,15 @@
 ---
 
 ## TC-015 – Verify cart contents after returning to products
+
+**Test Steps:**
+1. Open the login page.
+2. Enter the correct user credentials.
+3. Click Login.
+4. Add products to cart.
+5. Open the cart.
+6. Go back to the product list.
+7. Go back to the cart.
 
 **Expected Result:**
 - Previously added products remain in the cart.
@@ -243,6 +276,13 @@
 
 ## TC-016 – Verify product details
 
+**Test Steps:**
+1. Open the login page.
+2. Enter the correct user credentials.
+3. Click Login.
+4. Add product to the cart.
+5. Compare name, price and description with product on the main list.
+
 **Expected Result:**
 - Product name, description, price and Add to cart functionality are displayed correctly.
 
@@ -253,6 +293,14 @@
 
 ## TC-017 – Return to products from product details
 
+**Test Steps:**
+1. Open the login page.
+2. Enter the correct user credentials.
+3. Click Login.
+4. Add product to the cart.
+5. Go to the cart.
+6. Return to the product list.
+
 **Expected Result:**
 - User is returned to the product list.
 
@@ -262,6 +310,13 @@
 ---
 
 ## TC-018 – Change product quantity
+
+**Test Steps:**
+1. Open the login page.
+2. Enter the correct user credentials.
+3. Click Login.
+4. Add product to the cart.
+5. Go to the cart.
 
 **Expected Result:**
 - User can change the quantity of a product.
