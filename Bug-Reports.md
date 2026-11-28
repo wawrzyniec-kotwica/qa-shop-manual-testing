@@ -50,7 +50,7 @@ Status: Open – awaiting requirements clarification
 
 | Bug ID | Title | Severity | Priority | Status |
 |---|---|---|---|---|
-| BUG-001 | Order can be completed with an empty cart | High | High | Open – Retest failed |
+| BUG-001 | Not assessed | Not assessed | Awaiting requirements clarification
 
 ---
 
