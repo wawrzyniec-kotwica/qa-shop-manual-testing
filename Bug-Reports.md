@@ -32,18 +32,16 @@
 8. Continue and attempt to finish the order.
 
 **Expected Result:**
-- Application should prevent order completion when the shopping cart is empty.
-- An appropriate validation message should be displayed.
-
+- The expected behavior must be confirmed with the Product Owner.
+- It is unclear whether checkout with an empty cart should be allowed.
 **Actual Result:**
 - Application allows the user to complete an order without any products.
 
-**Severity:** High
+Severity: Not assessed – requirements clarification needed
 
-**Priority:** High
+Priority: Not assessed – requirements clarification needed
 
-**Status:** Open – Retest failed
-
+Status: Open – awaiting requirements clarification
 **Related Test Case:** TC-005
 
 ---
@@ -59,6 +57,11 @@
 **Retest Result:**
 - The bug still occurs.
 - Checkout can still be completed with an empty cart.
+Verification Result:
+- The observed behavior was reproduced.
+- Checkout can still be completed with an empty cart.
+- No confirmed defect fix has been verified.
+- Requirements clarification is needed.
 - **Retest Status:** FAIL
 - **Bug Status:** OPEN
 
