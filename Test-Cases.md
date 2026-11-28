@@ -99,8 +99,8 @@
 3. Complete the checkout steps if the application allows it.
 
 **Expected Result:**
-- Application should prevent placing an order without products.
-
+- Expected behavior requires confirmation from the Product Owner.
+- It is not yet confirmed whether checkout with an empty cart should be blocked.
 **Actual Result:** Application allowed an order to be completed without products during the observed test.  
 **Status:** INCONCLUSIVE
 
