@@ -48,21 +48,19 @@ Status: Open – awaiting requirements clarification
 
 ## Bug Report Summary
 
-| Bug ID | Title | Severity | Priority | Status |
-|---|---|---|---|---|
-| BUG-001 | Not assessed | Not assessed | Awaiting requirements clarification
 
+| BUG-001 || Bug ID | Title | Severity | Priority | Status |
+|---|---|---|---|---|
+| BUG-001 | Checkout with an empty cart | Not assessed | Not assessed | Awaiting requirements clarification |
 ---
 
 **Retest Result:**
 - The bug still occurs.
 - Checkout can still be completed with an empty cart.
-Verification Result:
+**Verification Result:**
 - The observed behavior was reproduced.
 - Checkout can still be completed with an empty cart.
-- No confirmed defect fix has been verified.
 - Requirements clarification is needed.
-- **Retest Status:** FAIL
-- **Bug Status:** OPEN
+- No confirmed defect fix has been verified.
 
 *Only defects actually observed during testing are included in this document.*
