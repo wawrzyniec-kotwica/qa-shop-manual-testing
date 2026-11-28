@@ -53,13 +53,13 @@ Status: Open – awaiting requirements clarification
 - Results apply to the tested environment.
 
 ## 6. Final Conclusion
+Most documented test cases passed successfully.
 
-The main shopping functionalities were tested.
+One test case remains inconclusive because the expected
+checkout behavior requires confirmation from the Product Owner.
 
-Most documented test cases passed. However, one high-priority defect was identified in the checkout process.
-
-The project remains in progress until the identified defect is retested and the final results are verified.
-
+The project remains in progress pending requirements
+clarification and final report verification.
 ## 7. Skills Demonstrated
 
 - Manual Software Testing
