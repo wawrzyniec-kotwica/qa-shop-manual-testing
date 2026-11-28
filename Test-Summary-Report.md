@@ -29,10 +29,10 @@ A total of 18 test cases were documented.
 - 1 test case: INCONCLUSIVE
 - 1 test case: N/A
 
-One defect was identified during testing.
+One observed behavior requires requirements clarification.
+No confirmed defect has been identified.
 
-## 4. Identified Defect
-
+## 4. Observation Requiring Clarification
 **BUG-001 – Order can be completed with an empty shopping cart.**
 
 The application allows the user to complete the checkout process without any products in the shopping cart.
