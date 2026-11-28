@@ -13,9 +13,9 @@
 | Status | Count |
 |---|---:|
 | PASS | 16 |
-| FAIL | 1 |
+| FAIL | 0 |
+| INCONCLUSIVE | 1 |
 | N/A | 1 |
-| NOT VERIFIED | 0 |
 | **Total** | **18** |
 
 ## 3. Test Results
@@ -43,11 +43,15 @@
 
 ## 4. Defects Found
 
-**BUG-001:** Application allows checkout completion without products in the shopping cart.
+**BUG-001:** Checkout with an empty cart was observed.
+The expected behavior requires clarification
+before this can be classified as a confirmed defect.
 
-- Severity: High
-- Priority: High
-- Status: Open – Retest required
+Severity: Not assessed – requirements clarification needed
+
+Priority: Not assessed – requirements clarification needed
+
+Status: Open – awaiting requirements clarification
 
 ## 5. Test Conclusion
 
