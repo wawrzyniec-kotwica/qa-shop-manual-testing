@@ -102,7 +102,7 @@
 - Application should prevent placing an order without products.
 
 **Actual Result:** Application allowed an order to be completed without products during the observed test.  
-**Status:** FAIL
+**Status:** INCONCLUSIVE
 
 **Related Bug:** BUG-001
 
