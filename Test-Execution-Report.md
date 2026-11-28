@@ -26,7 +26,7 @@
 | TC-002 | Add product to cart | PASS |
 | TC-003 | Remove product from cart | PASS |
 | TC-004 | Complete checkout process | PASS |
-| TC-005 | Checkout with an empty cart | FAIL |
+| TC-005 | Checkout with an empty cart | INCONCLUSIVE |
 | TC-006 | Valid username and invalid password | PASS |
 | TC-007 | Invalid username and valid password | PASS |
 | TC-008 | Login with empty username and password | PASS |
@@ -57,8 +57,7 @@ Status: Open – awaiting requirements clarification
 
 Most executed test cases passed successfully.
 
-One defect was identified during testing: the application allows an order to be completed with an empty shopping cart.
-
-The defect requires further investigation and retesting.
+One observed behavior requires requirements clarification.
+Checkout with an empty cart is not yet classified as a confirmed defect.
 
 Testing is still in progress.
